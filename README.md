@@ -15,7 +15,7 @@
 <p>
   <a href="mailto:jaleel.ds20@gmail.com"><img src="https://img.shields.io/badge/-Email%20me-141c21?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/in/jaleeldgk"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://x.com/jaleeldgk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Follow-%40jaleeldgk-3d444d?style=for-the-badge&logo=x&logoColor=white"><img src="https://img.shields.io/badge/Follow-%40jaleeldgk-141c21?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)"></picture></a>
+  <a href="https://x.com/jaleeldgk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-%40jaleeldgk-3d444d?style=for-the-badge&logo=x&logoColor=white"><img src="https://img.shields.io/badge/-%40jaleeldgk-141c21?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)"></picture></a>
   <a href="https://fiverr.com/jaleeldgk"><img src="https://img.shields.io/badge/Fiverr-jaleeldgk-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"></a>
   <a href="https://www.upwork.com/freelancers/~01bb3b42c2db29fba0"><img src="https://img.shields.io/badge/Upwork-Profile-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"></a>
 </p>
@@ -163,7 +163,7 @@ teams and clients across the UK, the US, Greece and Nigeria, and I'm open to ful
 <p>
   <a href="mailto:jaleel.ds20@gmail.com"><img src="https://img.shields.io/badge/-Email%20me-141c21?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/in/jaleeldgk"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://x.com/jaleeldgk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Follow-%40jaleeldgk-3d444d?style=for-the-badge&logo=x&logoColor=white"><img src="https://img.shields.io/badge/Follow-%40jaleeldgk-141c21?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)"></picture></a>
+  <a href="https://x.com/jaleeldgk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-%40jaleeldgk-3d444d?style=for-the-badge&logo=x&logoColor=white"><img src="https://img.shields.io/badge/-%40jaleeldgk-141c21?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)"></picture></a>
   <a href="https://wa.me/923146630339"><img src="https://img.shields.io/badge/WhatsApp-Message%20me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
 </p>
 
